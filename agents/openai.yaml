@@ -1,0 +1,4 @@
+interface:
+  display_name: "WHU Academic PPT"
+  short_description: "Generate Wuhan University GNSS academic PPTX slides"
+  default_prompt: "按武汉大学学术汇报 PPT 规范，用 python-pptx 生成 100% 原生可编辑幻灯片，严格遵守蓝顶栏 RGB(47,89,149)、灰框线 RGB(199,199,199)、纯黑 1.5pt 中号三角箭头、仅黑/红/白三色文字及通俗去 AI 味表达。"
